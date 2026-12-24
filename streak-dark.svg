@@ -7,6 +7,12 @@ text{font:14px "Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;fill:#9198a1;
 .value{font-size:32px;font-weight:700;fill:#f0f6fc}
 .accent{fill:#4493f8;font-weight:700}
 .t0{fill:#262c36}.t1{fill:#051d4d}.t2{fill:#0d419d}.t3{fill:#1f6feb}.t4{fill:#58a6ff}
+@media (prefers-reduced-motion:no-preference){
+.progress{transform-box:fill-box;transform-origin:left;animation:grow .6s ease-out}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:rise .4s ease-out backwards}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes rise{from{transform:scaleY(.25);opacity:.5}}
+}
 </style>
 <defs><linearGradient id="a"><stop offset="0" stop-color="#1f6feb"/><stop offset="1" stop-color="#58a6ff"/></linearGradient></defs>
 <rect x=".5" y=".5" width="759" height="309" rx="12" fill="#0d1117" stroke="#3d444d"/>
@@ -16,7 +22,7 @@ text{font:14px "Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;fill:#9198a1;
 <text x="24" y="98" class="accent"><tspan font-size="58">68</tspan><tspan dx="8" font-size="22">days</tspan></text>
 <text x="26" y="122">Oct 18 – Dec 24</text>
 <rect x="26" y="138" width="278" height="6" rx="3" class="t0"/>
-<rect x="26" y="138" width="278" height="6" rx="3" fill="url(#a)"/>
+<rect class="progress" x="26" y="138" width="278" height="6" rx="3" fill="url(#a)"/>
 <text x="26" y="167">Personal best</text>
 <text x="356" y="38" class="label">Longest streak</text>
 <text x="356" y="76" class="value">68 days</text>
@@ -27,35 +33,49 @@ text{font:14px "Segoe UI",Ubuntu,"Helvetica Neue",Arial,sans-serif;fill:#9198a1;
 <text x="26" y="225" class="label">Last 14 days</text>
 <text x="26" y="263" class="value">152</text>
 <text x="26" y="286">contributions</text>
-<rect class="t4" x="207" y="210" width="28" height="54" rx="3"><title>2026-12-11: 57</title></rect>
+<g class="bar" style="animation-delay:0ms"><rect class="t4" x="207" y="210" width="28" height="54" rx="3"><title>2026-12-11: 57</title></rect>
 <rect class="accent" x="207" y="210" width="28" height="3" rx="1.5"/>
+</g>
 <text x="207" y="286">Dec 11</text>
-<rect class="t1" x="245" y="256" width="28" height="8" rx="3"><title>2026-12-12: 2</title></rect>
+<g class="bar" style="animation-delay:10ms"><rect class="t1" x="245" y="256" width="28" height="8" rx="3"><title>2026-12-12: 2</title></rect>
 <rect class="accent" x="245" y="256" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="283" y="256" width="28" height="8" rx="3"><title>2026-12-13: 2</title></rect>
+</g>
+<g class="bar" style="animation-delay:20ms"><rect class="t1" x="283" y="256" width="28" height="8" rx="3"><title>2026-12-13: 2</title></rect>
 <rect class="accent" x="283" y="256" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="321" y="256" width="28" height="8" rx="3"><title>2026-12-14: 2</title></rect>
+</g>
+<g class="bar" style="animation-delay:30ms"><rect class="t1" x="321" y="256" width="28" height="8" rx="3"><title>2026-12-14: 2</title></rect>
 <rect class="accent" x="321" y="256" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="359" y="248" width="28" height="16" rx="3"><title>2026-12-15: 11</title></rect>
+</g>
+<g class="bar" style="animation-delay:40ms"><rect class="t1" x="359" y="248" width="28" height="16" rx="3"><title>2026-12-15: 11</title></rect>
 <rect class="accent" x="359" y="248" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="397" y="251" width="28" height="13" rx="3"><title>2026-12-16: 8</title></rect>
+</g>
+<g class="bar" style="animation-delay:50ms"><rect class="t1" x="397" y="251" width="28" height="13" rx="3"><title>2026-12-16: 8</title></rect>
 <rect class="accent" x="397" y="251" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="435" y="247" width="28" height="17" rx="3"><title>2026-12-17: 13</title></rect>
+</g>
+<g class="bar" style="animation-delay:60ms"><rect class="t1" x="435" y="247" width="28" height="17" rx="3"><title>2026-12-17: 13</title></rect>
 <rect class="accent" x="435" y="247" width="28" height="3" rx="1.5"/>
+</g>
 <text x="449" y="286" text-anchor="middle">Dec 17</text>
-<rect class="t1" x="473" y="253" width="28" height="11" rx="3"><title>2026-12-18: 6</title></rect>
+<g class="bar" style="animation-delay:70ms"><rect class="t1" x="473" y="253" width="28" height="11" rx="3"><title>2026-12-18: 6</title></rect>
 <rect class="accent" x="473" y="253" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="511" y="256" width="28" height="8" rx="3"><title>2026-12-19: 2</title></rect>
+</g>
+<g class="bar" style="animation-delay:80ms"><rect class="t1" x="511" y="256" width="28" height="8" rx="3"><title>2026-12-19: 2</title></rect>
 <rect class="accent" x="511" y="256" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="549" y="256" width="28" height="8" rx="3"><title>2026-12-20: 2</title></rect>
+</g>
+<g class="bar" style="animation-delay:90ms"><rect class="t1" x="549" y="256" width="28" height="8" rx="3"><title>2026-12-20: 2</title></rect>
 <rect class="accent" x="549" y="256" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="587" y="247" width="28" height="17" rx="3"><title>2026-12-21: 13</title></rect>
+</g>
+<g class="bar" style="animation-delay:100ms"><rect class="t1" x="587" y="247" width="28" height="17" rx="3"><title>2026-12-21: 13</title></rect>
 <rect class="accent" x="587" y="247" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="625" y="255" width="28" height="9" rx="3"><title>2026-12-22: 3</title></rect>
+</g>
+<g class="bar" style="animation-delay:110ms"><rect class="t1" x="625" y="255" width="28" height="9" rx="3"><title>2026-12-22: 3</title></rect>
 <rect class="accent" x="625" y="255" width="28" height="3" rx="1.5"/>
-<rect class="t2" x="663" y="239" width="28" height="25" rx="3"><title>2026-12-23: 22</title></rect>
+</g>
+<g class="bar" style="animation-delay:120ms"><rect class="t2" x="663" y="239" width="28" height="25" rx="3"><title>2026-12-23: 22</title></rect>
 <rect class="accent" x="663" y="239" width="28" height="3" rx="1.5"/>
-<rect class="t1" x="701" y="250" width="28" height="14" rx="3"><title>2026-12-24: 9</title></rect>
+</g>
+<g class="bar" style="animation-delay:130ms"><rect class="t1" x="701" y="250" width="28" height="14" rx="3"><title>2026-12-24: 9</title></rect>
 <rect class="accent" x="701" y="250" width="28" height="3" rx="1.5"/>
+</g>
 <text x="734" y="286" text-anchor="end">Dec 24</text>
 </svg>
